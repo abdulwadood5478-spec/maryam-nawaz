@@ -1,0 +1,8 @@
+{
+  "name": "Remix LOAN-PORTAL",
+  "description": "Imported from GitHub: abdulwadood5478-spec/LOAN-PORTAL",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
