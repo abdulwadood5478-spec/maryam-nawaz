@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "new-update-for-portal",
+  "name": "maryam-nawaz",
   "main": "worker/index.js",
   "compatibility_date": "2026-12-16",
 
